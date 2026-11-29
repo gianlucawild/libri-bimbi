@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+  <title>Libri Bimbi</title>
+  <meta name="theme-color" content="#ffd54a">
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" href="icons/icona.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Libri Bimbi">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- LIBRERIA -->
+  <section id="libreria" class="schermata attiva">
+    <header class="barra">
+      <h1>📚 Libri Bimbi</h1>
+      <button id="btn-impostazioni" class="tondo piccolo" aria-label="Impostazioni">⚙️</button>
+    </header>
+    <nav id="categorie"></nav>
+    <div id="scaffale"></div>
+  </section>
+
+  <!-- LETTORE -->
+  <section id="lettore" class="schermata">
+    <header class="barra">
+      <button id="btn-casa" class="tondo" aria-label="Libreria">🏠</button>
+      <div id="lingue">
+        <button data-lingua="it" class="lingua">🇮🇹</button>
+        <button data-lingua="en" class="lingua">🇬🇧</button>
+        <button data-lingua="itEn" class="lingua">🇮🇹🇬🇧</button>
+      </div>
+      <span id="numero-pagina"></span>
+    </header>
+    <div id="pagina">
+      <div id="illustrazione"></div>
+      <div id="testi"></div>
+    </div>
+    <footer class="comandi">
+      <button id="btn-indietro" class="tondo grande" aria-label="Pagina precedente">⬅️</button>
+      <button id="btn-leggi" class="tondo grande" aria-label="Leggi">🔊</button>
+      <button id="btn-avanti" class="tondo grande" aria-label="Pagina successiva">➡️</button>
+    </footer>
+  </section>
+
+  <!-- IMPOSTAZIONI (per i grandi) -->
+  <dialog id="impostazioni">
+    <form method="dialog">
+      <h2>Impostazioni</h2>
+      <label>Voce italiana <select id="voce-it"></select></label>
+      <label>Voce inglese <select id="voce-en"></select></label>
+      <label>Velocità <input id="velocita" type="range" min="0.5" max="1.1" step="0.05"> <output id="velocita-val"></output></label>
+      <label>Tono <input id="tono" type="range" min="0.8" max="1.4" step="0.05"> <output id="tono-val"></output></label>
+      <label class="riga"><input id="auto-lettura" type="checkbox"> Leggi da sola quando si gira pagina</label>
+      <label class="riga"><input id="auto-avanti" type="checkbox"> Gira pagina da sola dopo la lettura</label>
+      <div class="azioni">
+        <button type="button" id="btn-prova">▶️ Prova voce</button>
+        <button value="ok">Chiudi</button>
+      </div>
+      <p class="nota">Se le voci sembrano metalliche, scarica le voci "Avanzate/Premium" dalle impostazioni del tablet.</p>
+    </form>
+  </dialog>
+
+  <script src="app.js"></script>
+</body>
+</html>

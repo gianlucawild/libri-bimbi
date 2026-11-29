@@ -1,0 +1,59 @@
+{
+  "id": "dinosauri-01",
+  "titolo": { "it": "Adam e il piccolo dinosauro", "en": "Adam and the little dinosaur" },
+  "categoria": "fiabe",
+  "argomento": "dinosauri",
+  "copertina": "img/copertina.svg",
+  "pagine": [
+    {
+      "img": "img/p01.svg",
+      "testo": { "it": "Adam e il piccolo dinosauro", "en": "Adam and the little dinosaur" },
+      "audio": { "it": null, "en": null }
+    },
+    {
+      "img": "img/p02.svg",
+      "testo": { "it": "C'era una volta un piccolo dinosauro verde. Si chiamava Dino.", "en": "Once upon a time there was a little green dinosaur. His name was Dino." },
+      "audio": { "it": null, "en": null }
+    },
+    {
+      "img": "img/p03.svg",
+      "testo": { "it": "Dino cercava un amico. Guardava in alto. Guardava in basso.", "en": "Dino was looking for a friend. He looked up. He looked down." },
+      "audio": { "it": null, "en": null }
+    },
+    {
+      "img": "img/p04.svg",
+      "testo": { "it": "Ecco Adam! Ciao Dino! Vuoi giocare con me?", "en": "Here is Adam! Hi Dino! Do you want to play with me?" },
+      "audio": { "it": null, "en": null }
+    },
+    {
+      "img": "img/p05.svg",
+      "testo": { "it": "Dino era tanto felice. Fece un grande ruggito: ROAR!", "en": "Dino was so happy. He gave a big roar: ROAR!" },
+      "audio": { "it": null, "en": null }
+    },
+    {
+      "img": "img/p06.svg",
+      "testo": { "it": "Nel nido c'erano delle uova. Contiamo insieme: uno, due, tre!", "en": "There were some eggs in the nest. Let's count together: one, two, three!" },
+      "audio": { "it": null, "en": null }
+    },
+    {
+      "img": "img/p07.svg",
+      "testo": { "it": "Crac! Crac! Crac! Sono nati tre piccoli dinosauri.", "en": "Crack! Crack! Crack! Three baby dinosaurs were born." },
+      "audio": { "it": null, "en": null }
+    },
+    {
+      "img": "img/p08.svg",
+      "testo": { "it": "Arrivò la sera. La luna era alta nel cielo.", "en": "Evening came. The moon was high in the sky." },
+      "audio": { "it": null, "en": null }
+    },
+    {
+      "img": "img/p09.svg",
+      "testo": { "it": "Buonanotte Dino! Buonanotte Adam!", "en": "Good night Dino! Good night Adam!" },
+      "audio": { "it": null, "en": null }
+    },
+    {
+      "img": "img/p10.svg",
+      "testo": { "it": "Fine", "en": "The end" },
+      "audio": { "it": null, "en": null }
+    }
+  ]
+}

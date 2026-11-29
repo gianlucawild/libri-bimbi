@@ -1,0 +1,12 @@
+{
+  "categorie": [
+    { "id": "fiabe",   "nome": { "it": "Fiabe",   "en": "Stories" },  "emoji": "🐉", "colore": "#ffb74d" },
+    { "id": "numeri",  "nome": { "it": "Numeri",  "en": "Numbers" },  "emoji": "🔢", "colore": "#81c784" },
+    { "id": "lettere", "nome": { "it": "Lettere", "en": "Letters" },  "emoji": "🔤", "colore": "#64b5f6" },
+    { "id": "routine", "nome": { "it": "Ogni giorno", "en": "Every day" }, "emoji": "🪥", "colore": "#ba68c8" },
+    { "id": "inglese", "nome": { "it": "Inglese", "en": "English" },  "emoji": "🇬🇧", "colore": "#f06292" }
+  ],
+  "libri": [
+    { "percorso": "libri/fiabe/dinosauri-01/", "categoria": "fiabe" }
+  ]
+}

@@ -1,0 +1,77 @@
+:root {
+  --sfondo: #fff8e7;
+  --testo: #3b2f2f;
+  --evidenzia: #ffd54a;
+  --carta: #ffffff;
+  font-family: "Arial Rounded MT Bold", "Nunito", "Trebuchet MS", Arial, sans-serif;
+}
+* { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+html, body { margin: 0; height: 100%; background: var(--sfondo); color: var(--testo); overscroll-behavior: none; }
+body { user-select: none; -webkit-user-select: none; -webkit-touch-callout: none; }
+
+.schermata { display: none; height: 100dvh; flex-direction: column; padding: env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left); }
+.schermata.attiva { display: flex; }
+
+.barra { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 12px 16px; }
+.barra h1 { margin: 0; font-size: 1.8rem; }
+
+button { font: inherit; border: none; cursor: pointer; }
+.tondo { background: var(--carta); border-radius: 50%; width: 64px; height: 64px; font-size: 2rem; box-shadow: 0 4px 0 rgba(0,0,0,.12); }
+.tondo.piccolo { width: 48px; height: 48px; font-size: 1.4rem; }
+.tondo.grande { width: 84px; height: 84px; font-size: 2.6rem; }
+.tondo:active { transform: translateY(3px); box-shadow: 0 1px 0 rgba(0,0,0,.12); }
+.tondo:disabled { opacity: .3; }
+
+/* Libreria */
+#categorie { display: flex; gap: 12px; overflow-x: auto; padding: 4px 16px 16px; }
+.categoria { flex: 0 0 auto; border-radius: 24px; padding: 14px 22px; font-size: 1.4rem; box-shadow: 0 4px 0 rgba(0,0,0,.12); background: #eee; }
+.categoria.scelta { outline: 5px solid var(--testo); }
+#scaffale { flex: 1; overflow-y: auto; display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 20px; padding: 8px 16px 24px; align-content: start; }
+.libro { background: var(--carta); border-radius: 24px; overflow: hidden; box-shadow: 0 6px 0 rgba(0,0,0,.1); text-align: center; padding-bottom: 12px; }
+.libro img { width: 100%; display: block; }
+.libro h3 { margin: 10px 12px 0; font-size: 1.3rem; text-transform: uppercase; }
+.vuoto { grid-column: 1 / -1; text-align: center; font-size: 1.6rem; opacity: .6; padding-top: 40px; }
+
+/* Lettore */
+#lingue { display: flex; gap: 8px; }
+.lingua { background: var(--carta); border-radius: 20px; padding: 8px 14px; font-size: 1.6rem; opacity: .45; box-shadow: 0 3px 0 rgba(0,0,0,.1); }
+.lingua.scelta { opacity: 1; outline: 4px solid var(--evidenzia); }
+#numero-pagina { font-size: 1.2rem; min-width: 64px; text-align: right; opacity: .6; }
+
+#pagina { flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 12px; padding: 0 16px; min-height: 0; }
+#illustrazione { width: 100%; max-width: 900px; flex: 1; min-height: 0; display: flex; align-items: center; justify-content: center; }
+#illustrazione svg { max-width: 100%; max-height: 100%; border-radius: 24px; box-shadow: 0 6px 0 rgba(0,0,0,.1); }
+#testi { width: 100%; max-width: 900px; display: flex; flex-direction: column; gap: 6px; }
+.frase { font-size: clamp(1.4rem, 3.6vw, 2.4rem); line-height: 1.35; text-transform: uppercase; text-align: center; letter-spacing: .04em; margin: 0; }
+.frase.en { color: #2e5fa8; }
+.frase.secondaria { font-size: clamp(1.1rem, 2.6vw, 1.7rem); }
+.parola { border-radius: 10px; padding: 0 3px; transition: background .12s; cursor: pointer; }
+.parola.letta { background: var(--evidenzia); }
+
+.comandi { display: flex; justify-content: center; gap: 40px; padding: 12px 0 18px; }
+#btn-leggi.attivo { background: var(--evidenzia); }
+
+/* Elementi da toccare nelle illustrazioni */
+.tap { cursor: pointer; transform-box: fill-box; transform-origin: center bottom; }
+.tap.salta { animation: salta .6s ease; }
+@keyframes salta {
+  0%, 100% { translate: 0 0; }
+  30% { translate: 0 -22px; }
+  60% { translate: 0 0; }
+  80% { translate: 0 -8px; }
+}
+
+/* Impostazioni */
+dialog { border: none; border-radius: 24px; padding: 24px; max-width: 520px; width: 92%; }
+dialog::backdrop { background: rgba(0,0,0,.4); }
+dialog h2 { margin-top: 0; }
+dialog label { display: block; margin: 14px 0; font-size: 1.05rem; }
+dialog label.riga { display: flex; gap: 10px; align-items: center; }
+dialog select, dialog input[type=range] { width: 100%; font-size: 1rem; margin-top: 6px; }
+dialog .azioni { display: flex; justify-content: space-between; margin-top: 18px; }
+dialog .azioni button { padding: 12px 18px; border-radius: 14px; background: var(--evidenzia); font-size: 1.05rem; }
+dialog .nota { font-size: .85rem; opacity: .7; }
+
+@media (orientation: portrait) {
+  #illustrazione { flex: 0 1 auto; }
+}
