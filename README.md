@@ -15,3 +15,8 @@ Se vale `null`, legge il testo con la voce del tablet (impostazioni ⚙️: voce
 
 ## Categorie
 Fiabe · Numeri · Lettere · Ogni giorno · Inglese (modificabili in `libri/indice.json`).
+
+## Illustrazioni
+Le illustrazioni SVG si rigenerano con gli script in `strumenti/`:
+`python3 strumenti/genera_libro.py libri/fiabe/dinosauri-01/img icons`
+(personaggi in `personaggi.py`, sfondi animati in `scene.py`).

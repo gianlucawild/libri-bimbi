@@ -1,6 +1,6 @@
 // Service worker: salva tutto quello che viene aperto, così i libri funzionano anche senza internet.
 // Strategia "stale-while-revalidate": risponde subito dalla cache e intanto scarica l'eventuale versione nuova.
-const CACHE = 'libri-bimbi-v1';
+const CACHE = 'libri-bimbi-v2';
 const BASE = ['./', 'index.html', 'style.css', 'app.js', 'manifest.json', 'libri/indice.json',
   'icons/icona.svg', 'icons/icona-192.png', 'icons/apple-touch-icon.png'];
 

@@ -1,57 +1,87 @@
 {
   "id": "dinosauri-01",
-  "titolo": { "it": "Adam e il piccolo dinosauro", "en": "Adam and the little dinosaur" },
+  "titolo": { "it": "Adam, Dino e l'uovo misterioso", "en": "Adam, Dino and the mystery egg" },
   "categoria": "fiabe",
   "argomento": "dinosauri",
   "copertina": "img/copertina.svg",
   "pagine": [
     {
       "img": "img/p01.svg",
-      "testo": { "it": "Adam e il piccolo dinosauro", "en": "Adam and the little dinosaur" },
+      "testo": { "it": "Adam, Dino e l'uovo misterioso", "en": "Adam, Dino and the mystery egg" },
       "audio": { "it": null, "en": null }
     },
     {
       "img": "img/p02.svg",
-      "testo": { "it": "C'era una volta un piccolo dinosauro verde. Si chiamava Dino.", "en": "Once upon a time there was a little green dinosaur. His name was Dino." },
+      "testo": { "it": "In una valle verde, vicino a un vulcano che sbuffava piano piano, viveva Dino, un piccolo dinosauro verde.", "en": "In a green valley, near a volcano that puffed softly, lived Dino, a little green dinosaur." },
       "audio": { "it": null, "en": null }
     },
     {
       "img": "img/p03.svg",
-      "testo": { "it": "Dino cercava un amico. Guardava in alto. Guardava in basso.", "en": "Dino was looking for a friend. He looked up. He looked down." },
+      "testo": { "it": "Ogni mattina Adam correva da lui. Ciao Dino! Che cosa facciamo oggi?", "en": "Every morning Adam ran to see him. Hi Dino! What shall we do today?" },
       "audio": { "it": null, "en": null }
     },
     {
       "img": "img/p04.svg",
-      "testo": { "it": "Ecco Adam! Ciao Dino! Vuoi giocare con me?", "en": "Here is Adam! Hi Dino! Do you want to play with me?" },
+      "testo": { "it": "Rotola, rotola, rotola... Giù dalla collina arrivò un uovo grande grande, tutto a pois blu!", "en": "Roll, roll, roll... Down the hill came a big, big egg, covered in blue spots!" },
       "audio": { "it": null, "en": null }
     },
     {
       "img": "img/p05.svg",
-      "testo": { "it": "Dino era tanto felice. Fece un grande ruggito: ROAR!", "en": "Dino was so happy. He gave a big roar: ROAR!" },
+      "testo": { "it": "Adam e Dino si guardarono. Di chi sarà quest'uovo?", "en": "Adam and Dino looked at each other. Whose egg could this be?" },
       "audio": { "it": null, "en": null }
     },
     {
       "img": "img/p06.svg",
-      "testo": { "it": "Nel nido c'erano delle uova. Contiamo insieme: uno, due, tre!", "en": "There were some eggs in the nest. Let's count together: one, two, three!" },
+      "testo": { "it": "Nel prato c'era Tricky, il triceratopo. È tuo quest'uovo? No, le mie uova sono gialle!", "en": "In the meadow was Tricky the triceratops. Is this your egg? No, my eggs are yellow!" },
       "audio": { "it": null, "en": null }
     },
     {
       "img": "img/p07.svg",
-      "testo": { "it": "Crac! Crac! Crac! Sono nati tre piccoli dinosauri.", "en": "Crack! Crack! Crack! Three baby dinosaurs were born." },
+      "testo": { "it": "In cielo volava Ptera, lo pterodattilo. È tuo quest'uovo? No, le mie uova sono piccole piccole!", "en": "In the sky flew Ptera the pterodactyl. Is this your egg? No, my eggs are tiny!" },
       "audio": { "it": null, "en": null }
     },
     {
       "img": "img/p08.svg",
-      "testo": { "it": "Arrivò la sera. La luna era alta nel cielo.", "en": "Evening came. The moon was high in the sky." },
+      "testo": { "it": "Vicino al fiume c'era Steggy, lo stegosauro. È tuo quest'uovo? No, le mie uova sono a righe!", "en": "By the river was Steggy the stegosaurus. Is this your egg? No, my eggs are striped!" },
       "audio": { "it": null, "en": null }
     },
     {
       "img": "img/p09.svg",
-      "testo": { "it": "Buonanotte Dino! Buonanotte Adam!", "en": "Good night Dino! Good night Adam!" },
+      "testo": { "it": "Ma allora... di chi sarà quest'uovo? All'improvviso la terra tremò: BUM! BUM! BUM!", "en": "So... whose egg could this be? Suddenly the ground shook: BOOM! BOOM! BOOM!" },
       "audio": { "it": null, "en": null }
     },
     {
       "img": "img/p10.svg",
+      "testo": { "it": "Arrivò un dinosauro alto alto, con il collo lungo lungo. Era Mamma Brachiosauro! Il mio uovo! Grazie, bambini!", "en": "A tall, tall dinosaur arrived, with a long, long neck. It was Mama Brachiosaurus! My egg! Thank you, children!" },
+      "audio": { "it": null, "en": null }
+    },
+    {
+      "img": "img/p11.svg",
+      "testo": { "it": "Crac... crac... CRAC! L'uovo si aprì.", "en": "Crack... crack... CRACK! The egg opened." },
+      "audio": { "it": null, "en": null }
+    },
+    {
+      "img": "img/p12.svg",
+      "testo": { "it": "Ne uscì un cucciolo tutto a pois blu. Ciao! Io mi chiamo Pallino!", "en": "Out came a baby with blue spots. Hello! My name is Dotty!" },
+      "audio": { "it": null, "en": null }
+    },
+    {
+      "img": "img/p13.svg",
+      "testo": { "it": "Che festa! Tutti fecero un grande ruggito di gioia: ROAR!", "en": "What a party! Everybody gave a big happy roar: ROAR!" },
+      "audio": { "it": null, "en": null }
+    },
+    {
+      "img": "img/p14.svg",
+      "testo": { "it": "Il sole andò a dormire dietro il vulcano. Pallino si accoccolò vicino alla sua mamma.", "en": "The sun went to sleep behind the volcano. Dotty snuggled up close to his mama." },
+      "audio": { "it": null, "en": null }
+    },
+    {
+      "img": "img/p15.svg",
+      "testo": { "it": "Buonanotte, Pallino. Buonanotte, Dino. Buonanotte, Adam.", "en": "Good night, Dotty. Good night, Dino. Good night, Adam." },
+      "audio": { "it": null, "en": null }
+    },
+    {
+      "img": "img/p16.svg",
       "testo": { "it": "Fine", "en": "The end" },
       "audio": { "it": null, "en": null }
     }
