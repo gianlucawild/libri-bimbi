@@ -1,0 +1,24 @@
+{
+  "id": "natale-01",
+  "titolo": { "it": "Adam, Dino e la stella di Natale", "en": "Adam, Dino and the Christmas star" },
+  "categoria": "fiabe",
+  "argomento": "natale",
+  "copertina": "img/copertina.svg",
+  "pagine": [
+    { "img": "img/p01.svg", "testo": { "it": "Adam, Dino e la stella di Natale", "en": "Adam, Dino and the Christmas star" }, "audio": { "it": null, "en": null } },
+    { "img": "img/p02.svg", "testo": { "it": "Nella valle dei dinosauri cadeva la neve. Era la prima volta! Dino guardava i fiocchi bianchi, a bocca aperta.", "en": "Snow was falling in the dinosaur valley. For the very first time! Dino watched the white snowflakes with his mouth wide open." }, "audio": { "it": null, "en": null } },
+    { "img": "img/p03.svg", "testo": { "it": "Arrivò Adam con un piccolo albero. Dino, facciamo l'albero di Natale!", "en": "Adam came with a little tree. Dino, let's make a Christmas tree!" }, "audio": { "it": null, "en": null } },
+    { "img": "img/p04.svg", "testo": { "it": "Appesero le palline: una rossa, una gialla e una blu.", "en": "They hung the baubles: a red one, a yellow one and a blue one." }, "audio": { "it": null, "en": null } },
+    { "img": "img/p05.svg", "testo": { "it": "Ma in cima all'albero mancava qualcosa... La stella! Dov'è la stella?", "en": "But something was missing at the top of the tree... The star! Where is the star?" }, "audio": { "it": null, "en": null } },
+    { "img": "img/p06.svg", "testo": { "it": "Chiesero al coniglio Batuffolo. Hai visto la stella? No, ho visto solo carote!", "en": "They asked Fluffy the rabbit. Have you seen the star? No, I've only seen carrots!" }, "audio": { "it": null, "en": null } },
+    { "img": "img/p07.svg", "testo": { "it": "Chiesero all'orso Bruno. Hai visto la stella? No, io stavo dormendo!", "en": "They asked Bruno the bear. Have you seen the star? No, I was sleeping!" }, "audio": { "it": null, "en": null } },
+    { "img": "img/p08.svg", "testo": { "it": "Chiesero alla renna Saetta. Hai visto la stella? Sì! Guardate in cielo!", "en": "They asked Dash the reindeer. Have you seen the star? Yes! Look up in the sky!" }, "audio": { "it": null, "en": null } },
+    { "img": "img/p09.svg", "testo": { "it": "Nel cielo scuro arrivava una slitta. Din don, din don!", "en": "A sleigh was coming across the dark sky. Ding dong, ding dong!" }, "audio": { "it": null, "en": null } },
+    { "img": "img/p10.svg", "testo": { "it": "Era Babbo Natale! Oh oh oh! Ho trovato una stella per il vostro albero.", "en": "It was Santa Claus! Ho ho ho! I found a star for your tree." }, "audio": { "it": null, "en": null } },
+    { "img": "img/p11.svg", "testo": { "it": "Adam salì sulla schiena di Dino, si allungò, si allungò... e mise la stella in cima!", "en": "Adam climbed onto Dino's back, stretched, stretched... and put the star on top!" }, "audio": { "it": null, "en": null } },
+    { "img": "img/p12.svg", "testo": { "it": "L'albero si accese di tante luci colorate. Oooh!", "en": "The tree lit up with lots of colorful lights. Oooh!" }, "audio": { "it": null, "en": null } },
+    { "img": "img/p13.svg", "testo": { "it": "Sotto l'albero c'erano tre regali. Contiamoli: uno, due, tre!", "en": "Under the tree there were three presents. Let's count them: one, two, three!" }, "audio": { "it": null, "en": null } },
+    { "img": "img/p14.svg", "testo": { "it": "Un grande abbraccio per tutti. Buon Natale!", "en": "A big hug for everyone. Merry Christmas!" }, "audio": { "it": null, "en": null } },
+    { "img": "img/p15.svg", "testo": { "it": "Fine", "en": "The end" }, "audio": { "it": null, "en": null } }
+  ]
+}
